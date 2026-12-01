@@ -1,4 +1,4 @@
-const DATA_URL="data/licnosti.json?v=20261119-monument";
+const DATA_URL = "data/licnosti.json?v=20261201-blagoje-photo";
 let people=[],selectedId=null,script="cir",mapInstance=null,mapMarkers=[];
 const $=id=>document.getElementById(id);
 const labels={
