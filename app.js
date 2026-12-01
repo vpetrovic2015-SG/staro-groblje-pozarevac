@@ -95,8 +95,8 @@ function activateLazyModelViewer(p){
   observer.observe(viewer);
  }else load();
 }
-function showIntroduction(){document.querySelector(".app-shell").classList.add("is-hidden");document.getElementById("uvod").classList.remove("is-hidden");document.querySelectorAll("#mainNav a").forEach(a=>a.classList.toggle("nav-active",a.getAttribute("href")==="#uvod"));window.scrollTo({top:0,behavior:"auto"});}
-function activateCatalogue(){document.getElementById("uvod").classList.add("is-hidden");document.querySelector(".app-shell").classList.remove("is-hidden");document.querySelectorAll("#mainNav a").forEach(a=>a.classList.toggle("nav-active",a.getAttribute("href")!=="#uvod"&&a.getAttribute("href")===location.hash));}
+function showIntroduction(){document.getElementById("uvod").classList.remove("is-hidden");document.querySelector(".app-shell").classList.remove("is-hidden");document.querySelectorAll("#mainNav a").forEach(a=>a.classList.toggle("nav-active",a.getAttribute("href")==="#uvod"));window.scrollTo({top:0,behavior:"auto"});}
+function activateCatalogue(){document.getElementById("uvod").classList.remove("is-hidden");document.querySelector(".app-shell").classList.remove("is-hidden");document.querySelectorAll("#mainNav a").forEach(a=>a.classList.toggle("nav-active",a.getAttribute("href")!=="#uvod"&&a.getAttribute("href")===location.hash));}
 function showProfile(id){
  const p=people.find(x=>x.id===id);if(!p)return;selectedId=id;renderList();
  const extras=(p.fotografije_dodatne||[]).filter(Boolean);
