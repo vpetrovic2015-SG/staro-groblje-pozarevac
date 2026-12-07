@@ -1056,5 +1056,27 @@
     ],
     "izvori": "Миролјуб Поповић – Цицко, „Нека сећање траје – Стари Пожаревац“, одломак о Благоју Љ. Урошевићу. Године рођења и смрти и старост приликом избора 1936. године исправљене према податку корисника.",
     "fotografija_groba": "assets/grobna-mesta/blagoje-urosevic-grob.jpg"
+  },
+  {
+    "id": "zivomir-tasic",
+    "ime": "Др Живомир Тасић",
+    "ime_lat": "Dr Živomir Tasić",
+    "zanimanje": "Лекар специјалиста медицине рада и спортски лекар",
+    "zanimanje_lat": "Lekar specijalista medicine rada i sportski lekar",
+    "godine": "1940–2020",
+    "biografija": "Рођен је 23. јануара 1940. године у Смедереву. Основну школу и Гимназију завршио је у Смедереву, а Медицински факултет у Београду. По завршетку факултета долази у пожаревачко здравство и у њему остаје до данашњих дана. Специјалиста је медицине рада у Пожаревцу.\n\nСкоро цео радни век провео је на руководећим радним местима у Дому здравља. Иако руководилац, није запостављао лекарску ординацију и медицинску науку. За изузетно стручан и самопрегоран рад добио је бројна признања, од којих издваја награду „Др Драгиша Мишовић“.\n\nПородичну традицију лекара наставља његова ћерка др Драгана Ракић, која као лекар специјалиста, гинеколог-акушер, ради у пожаревачкој болници.\n\nКао средњошколац и студент активно се бавио рукометом (био је голман) РК „Смедерево“ – Смедерево. По престанку активног бављења рукометом годинама је био уз рукометаше РК „Млади Радник“ Пожаревац, као лекар клуба. Због радних обавеза престаје да обавља функцију лекара клуба, али је и даље одан спорту, увек спреман да помогне свим спортистима и спортским радницима.\n\nЗа допринос развоју спорта Браничевског округа и Спортски савез општине Пожаревац доделили су му Повељу спорта 1992. године, а 26. јануара 1998. године додељена му је Повеља спорта за животно дело Браничевског округа.",
+    "biografija_lat": "Rođen je 23. januara 1940. godine u Smederevu. Osnovnu školu i Gimnaziju završio je u Smederevu, a Medicinski fakultet u Beogradu. Po završetku fakulteta dolazi u požarevačko zdravstvo i u njemu ostaje do današnjih dana. Specijalista je medicine rada u Požarevcu.\n\nSkoro ceo radni vek proveo je na rukovodećim radnim mestima u Domu zdravlja. Iako rukovodilac, nije zapostavljao lekarsku ordinaciju i medicinsku nauku. Za izuzetno stručan i samopregoran rad dobio je brojna priznanja, od kojih izdvaja nagradu „Dr Dragiša Mišović“.\n\nPorodičnu tradiciju lekara nastavlja njegova ćerka dr Dragana Rakić, koja kao lekar specijalista, ginekolog-akušer, radi u požarevačkoj bolnici.\n\nKao srednjoškolac i student aktivno se bavio rukometom (bio je golman) RK „Smederevo“ – Smederevo. Po prestanku aktivnog bavljenja rukometom godinama je bio uz rukometaše RK „Mladi Radnik“ Požarevac, kao lekar kluba. Zbog radnih obaveza prestaje da obavlja funkciju lekara kluba, ali je i dalje odan sportu, uvek spreman da pomogne svim sportistima i sportskim radnicima.\n\nZa doprinos razvoju sporta Braničevskog okruga i Sportski savez opštine Požarevac dodelili su mu Povelju sporta 1992. godine, a 26. januara 1998. godine dodeljena mu je Povelja sporta za životno delo Braničevskog okruga.",
+    "biografija_en": "Živomir Tasić was born on 23 January 1940 in Smederevo. He completed primary school and secondary school in Smederevo, and graduated from the Faculty of Medicine in Belgrade. After graduating, he joined the healthcare service in Požarevac, where he continued his career. He specialised in occupational medicine.\n\nHe spent almost his entire working life in managerial positions at the Health Centre. Despite his managerial responsibilities, he remained committed to medical practice and medical science. In recognition of his outstanding professional work and dedication, he received numerous awards, including the “Dr Dragiša Mišović” award.\n\nThe family medical tradition was continued by his daughter, Dr Dragana Rakić, a specialist in gynaecology and obstetrics who works at the Požarevac hospital.\n\nAs a secondary-school pupil and university student, he was actively involved in handball and played as a goalkeeper for the Smederevo Handball Club. After ending his active playing career, he remained close to the players of “Mladi Radnik” Požarevac for many years, serving as the club doctor. Although work commitments eventually prevented him from continuing in that role, he remained devoted to sport and ready to help athletes and sports professionals.\n\nFor his contribution to the development of sport in the Braničevo District, he received the Sports Charter from the Sports Association of the Municipality of Požarevac in 1992. On 26 January 1998, he was awarded the Braničevo District Sports Charter for Lifetime Achievement.",
+    "parcela": "2",
+    "grobno_mesto": "43 N.B.",
+    "lat": 44.629897,
+    "lon": 21.18071,
+    "fotografija": "assets/licnosti/zivomir-tasic.jpg",
+    "fotografija_groba": "assets/grobna-mesta/zivomir-tasic-grob.jpg",
+    "kategorije": [
+      "lekari",
+      "sport"
+    ],
+    "izvori": "„Нека сећање траје“ – текст са достављене странице о др Живомиру Тасићу; фотографија портрета и фотографија гробног места достављене за профил."
   }
 ]
