@@ -34,6 +34,7 @@ function setLang(lang){
  if(lang!=="cir"){
   const a=document.querySelectorAll(".monument-feature");
   a.forEach((article,i)=>{
+   if(i===2)return; // Treća priča je za sada dostupna na srpskom.
    const nodes=article.querySelectorAll(".monument-kicker,h4,.monument-feature-copy>p,.monument-facts dt,.monument-facts dd,.monument-source-note,figcaption");
    const arr=pageCopy[lang]; let k=i===0?0:16;
    const count=i===0?16:16;
