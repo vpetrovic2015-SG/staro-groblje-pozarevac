@@ -63,8 +63,30 @@
   <section class="all-map" id="mapa"><h2 data-i18n="mapTitle">Мапа Старог гробља</h2><div id="map" class="map"></div><p class="map-note" data-i18n="mapNote">Приказане су само личности за које су координате гробног места унете у базу.</p></section>
  </section>
 </main>
-<footer><span data-i18n="footerBrand">СТАРО ГРОБЉЕ • ПОЖАРЕВАЦ</span> <span data-i18n="tagline">Дигитални водич кроз историју</span></footer>
+<footer><span data-i18n="footerBrand">СТАРО ГРОБЉЕ • ПОЖАРЕВАЦ</span> <span data-i18n="tagline">Дигитални водич кроз историју</span><div id="siteVisits" class="site-visits" aria-live="polite">Укупно посета: учитавање…</div></footer>
 
 
 <script src="app.js?v=20261202-city-link"></script>
+<script data-goatcounter="https://vpetrovic.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  var attempts = 0;
+  var timer = setInterval(function () {
+    attempts++;
+    if (window.goatcounter && typeof window.goatcounter.visit_count === "function") {
+      clearInterval(timer);
+      window.goatcounter.visit_count({
+        append: "#siteVisits",
+        path: "TOTAL",
+        no_branding: true,
+        style: "div { display:inline-flex; align-items:center; gap:8px; border:1px solid #9b875d; border-radius:20px; padding:7px 13px; color:#f1dfb5; background:#203126; font:600 13px Inter,Arial,sans-serif; } #gcvc-views { font-weight:700; color:#fff2c9; }"
+      });
+    } else if (attempts >= 100) {
+      clearInterval(timer);
+      var target = document.getElementById("siteVisits");
+      if (target) target.textContent = "Статистика посета тренутно није доступна.";
+    }
+  }, 100);
+})();
+</script>
 </body></html>
