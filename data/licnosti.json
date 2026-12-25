@@ -1078,5 +1078,26 @@
       "sport"
     ],
     "izvori": "„Нека сећање траје“ – текст са достављене странице о др Живомиру Тасићу; фотографија портрета и фотографија гробног места достављене за профил."
+  },
+  {
+    "id": "petar-crnobrnja",
+    "ime": "Петар Црнобрња",
+    "ime_lat": "Petar Crnobrnja",
+    "zanimanje": "Новинар, радио-водитељ, певач и спортиста",
+    "zanimanje_lat": "Novinar, radio-voditelj, pevač i sportista",
+    "godine": "1946–2015",
+    "biografija": "Петар Црнобрња рођен је 1946. године у Жабарима. Основну школу и Гимназију завршио је у Пожаревцу, где је провео радни век.\n\nНовинарску каријеру започео је 1974. године у Радио Пожаревцу, где је провео највећи део свог радног века као уредник и водитељ култне емисије „Ваш избор – наша плоча“. Остаће упамћен као заштитни глас Радио Пожаревца.\n\nПамтиће се и као певач рок групе „Дијаманти“, током шездесетих и седамдесетих година, али и као спортиста – голман фудбалског клуба „Железничар“ из Пожаревца. Паралелно је сарађивао и са листом „Реч народа“.\n\nГодине 2000. прелази на Регионалну САТ телевизију, где је радио као уредник информативног програма. Учествовао је у организацији бројних хуманитарних манифестација у Србији и ван њених граница.\n\nПетар Црнобрња преминуо је у Пожаревцу 3. децембра 2015. године. Сахрањен је на Старом гробљу у Пожаревцу.",
+    "biografija_lat": "Petar Crnobrnja rođen je 1946. godine u Žabarima. Osnovnu školu i Gimnaziju završio je u Požarevcu, gde je proveo radni vek.\n\nNovinarsku karijeru započeo je 1974. godine u Radio Požarevcu, gde je proveo najveći deo svog radnog veka kao urednik i voditelj kultne emisije „Vaš izbor – naša ploča“. Ostaće upamćen kao zaštitni glas Radio Požarevca.\n\nPamtiće se i kao pevač rok grupe „Dijamanti“ tokom šezdesetih i sedamdesetih godina, ali i kao sportista – golman fudbalskog kluba „Železničar“ iz Požarevca. Paralelno je sarađivao i sa listom „Reč naroda“.\n\nGodine 2000. prelazi na Regionalnu SAT televiziju, gde je radio kao urednik informativnog programa. Učestvovao je u organizaciji brojnih humanitarnih manifestacija u Srbiji i van njenih granica.\n\nPetar Crnobrnja preminuo je u Požarevcu 3. decembra 2015. godine. Sahranjen je na Starom groblju u Požarevcu.",
+    "biografija_en": "Petar Crnobrnja was born in 1946 in Žabari. He completed primary school and secondary school in Požarevac, where he spent his working life.\n\nHe began his journalism career in 1974 at Radio Požarevac, where he spent most of his professional life as an editor and host of the popular programme “Your Choice – Our Record”. He is remembered as the distinctive voice of Radio Požarevac.\n\nHe was also known as the singer of the rock band “Dijamanti” during the 1960s and 1970s, and as a sportsman, serving as goalkeeper for the Požarevac football club “Železničar”. Alongside his radio work, he also contributed to the newspaper “Reč naroda”.\n\nIn 2000, he joined Regional SAT Television, where he worked as editor of the news programme. He helped organise numerous charity events in Serbia and abroad.\n\nPetar Crnobrnja died in Požarevac on 3 December 2015. He is buried at the Old Cemetery in Požarevac.",
+    "parcela": "11",
+    "grobno_mesto": "5/2 NB",
+    "lat": 44.630246,
+    "lon": 21.177414,
+    "kategorije": [
+      "novinari",
+      "umetnici",
+      "sport"
+    ],
+    "izvori": "Биографски подаци достављени за дигитални каталог Старог гробља у Пожаревцу."
   }
 ]
